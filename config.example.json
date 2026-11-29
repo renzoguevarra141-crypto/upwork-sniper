@@ -1,0 +1,17 @@
+{
+  "searches": [
+    {"label": "Most Recent feed", "kind": "smart_search", "params": {"mode": "most_recent", "days_posted": 1, "limit": 10}},
+    {"label": "automation", "kind": "search", "params": {"query": "n8n OR Zapier OR Make.com automation", "sort": "recency", "limit": 10}},
+    {"label": "ai agents", "kind": "search", "params": {"query": "AI agent OR chatbot OR Claude", "sort": "recency", "limit": 10}}
+  ],
+  "good_words": ["n8n", "zapier", "make.com", "automation", "workflow", "ai agent", "chatbot", "crm", "gohighlevel", "api", "webhook", "dashboard"],
+  "bad_words": ["data entry", "virtual assistant", "cold call", "appointment setter", "video editor", "graphic design", "writer", "bookkeep"],
+  "skip_countries": [],
+  "max_age_minutes": 60,
+  "max_proposals": 15,
+  "min_fixed_budget": 100,
+  "min_hourly_rate": 20,
+  "require_payment_verified": true,
+  "go_score": 6,
+  "max_alerts_per_day": 15
+}
